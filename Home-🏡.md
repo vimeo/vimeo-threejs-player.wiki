@@ -1,7 +1,9 @@
 ### Welcome to the vimeo-threejs-player wiki 👋🏼
 
-Guides:
+#### Guides:
+- [Getting Started 🚀](Getting-Started-🚀.md)
 
-
-Contribution:
+#### Contribution:
+- Setting up the development enviroment
+- Build commands
 

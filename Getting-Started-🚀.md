@@ -1,16 +1,16 @@
-To get started, pick the option the best suits your needs. If you are not sure which we highly recomend [starting with Glitch](#using-glitch).
+To get started, pick the option the best suits your needs. If you are not sure which we highly recommend [starting with Glitch](#using-glitch).
 - [Using Glitch](#using-glitch)
 - [Using the Github repository](#using-the-github-repository)
 - [Using the player in a pre-existing web-app](#using-the-player-in-a-pre-existing-web-app)
 
-> Streaming Vimeo videos requires video file access via the Vimeo API. Accessing video files is limited to [Vimeo Pro and Business](https://vimeo.com/upgrade) customers.
+> Streaming Vimeo videos require video file access via the Vimeo API. Accessing video files is limited to [Vimeo Pro and Business](https://vimeo.com/upgrade) customers.
 
 #### Using Glitch:
 Getting started with Glitch is simple. First Remix the Glitch example:
 
 [Glitch Remix badge]
 
-Next, generate your own Vimeo API token to acsses your videos. You can [generate the token here](https://vimeo-authy.herokuapp.com/auth/vimeo/webgl), and then copy and paste it into the *.env* file from the Glitch project file browser.
+Next, generate your own Vimeo API token to access your videos. You can [generate the token here](https://vimeo-authy.herokuapp.com/auth/vimeo/webgl), and then copy and paste it into the *.env* file from the Glitch project file browser.
 
 Next, pick one of the examples you would like to use in `examples/`. If you are not sure, head over to `examples/basic.html` and change the [video id in line 77](https://github.com/vimeo/vimeo-threejs-player/blob/master/examples/basic.html#L77) to your Vimeo video id. It should look something like:
  ```js
@@ -31,7 +31,7 @@ After cloning, navigate into the folder and run the following command from it:
 ```sh
 yarn install
 ```
-Next, generate your own Vimeo API token to acsses your videos. You can [generate the token here](https://vimeo-authy.herokuapp.com/auth/vimeo/webgl). Once you have the token, create an empty `.env` file in the main folder and structure it to look like
+Next, generate your own Vimeo API token to access your videos. You can [generate the token here](https://vimeo-authy.herokuapp.com/auth/vimeo/webgl). Once you have the token, create an empty `.env` file in the main folder and structure it to look like
 ```sh
 VIMEO_TOKEN=your_vimeo_api_token
 ```
@@ -48,7 +48,7 @@ Launch the example you picked in your browser and you should see the player with
 Having issues?  ask on [StackOverflow](https://stackoverflow.com/questions/ask/?tags=vimeo)
 
 #### Using the player in a pre-existing web-app:
-In order to use the player in your pre-existing web application you would need to add a route to request the Vimeo API and return the results to the front-end player. If you are using `Node.js` [have a look at our sample server](https://github.com/vimeo/vimeo-threejs-player/blob/master/server.js#L69-L87).
+In order to use the player in your pre-existing web application, you would need to add a route to request the Vimeo API and return the results to the front-end player. If you are using `Node.js` [have a look at our sample server](https://github.com/vimeo/vimeo-threejs-player/blob/master/server.js#L69-L87).
 ```js
 app.get('/vimeo/api', (request, response) => {
   let api = new Vimeo(null, null, process.env.VIMEO_TOKEN);

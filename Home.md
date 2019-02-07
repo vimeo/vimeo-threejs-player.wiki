@@ -5,5 +5,5 @@
 
 #### Contribution:
 - [Setting up the development enviroment 👷🏽‍](Setting-up-the-development-environment-👷🏽‍)
-- [Build commands 🛠]()
+- [Build commands 🛠](Build-commands-🛠)
 
